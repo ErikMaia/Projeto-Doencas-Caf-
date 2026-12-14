@@ -1,0 +1,4 @@
+/agroleaf_data/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
